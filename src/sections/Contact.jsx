@@ -10,7 +10,7 @@ function Contact() {
       <div className="contact-content">
 
         <p className="contact-intro">
-          I'm open to frontend development opportunities,
+          I'm open to fullstack development opportunities,
           internships, and entry-level software roles.
         </p>
 

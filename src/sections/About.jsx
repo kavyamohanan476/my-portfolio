@@ -9,10 +9,10 @@ function About() {
       <div className="about-content">
         <div className="about-text">
           <p>
-            I'm a BCA graduate focused on frontend development and
+            I'm a BCA graduate focused on software development and
             building responsive web applications. I enjoy turning
-            ideas into clean, user-friendly interfaces using React,
-            JavaScript, HTML, and CSS.
+            ideas into clean, user friendly interfaces using React,
+            Node, Express, JavaScript, HTML, and CSS.
           </p>
 
           <p>
@@ -24,8 +24,8 @@ function About() {
           </p>
 
           <p>
-            I'm looking for an opportunity as a Junior Frontend
-            Developer where I can contribute to real-world projects,
+            I'm looking for an opportunity as a Junior Software
+            Developer where I can contribute to real world projects,
             continue learning, and grow as a developer.
           </p>
         </div>

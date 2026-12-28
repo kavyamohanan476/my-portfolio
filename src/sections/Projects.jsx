@@ -2,15 +2,15 @@ import ProjectCard from "../components/ProjectCard";
 
 const projects = [
   {
-    number: "01",
-    title: "Job Trail Simulator",
-    description:
-      "An AI-based career simulation platform that helps users explore different job roles through practical, role-specific tasks and interactive simulations.",
-    image: "/projects/job-trail-simulator.png",
-    technologies: ["React", "FastAPI", "SQLite", "Gemini API"],
-    github: "https://github.com/Kavya-476/Job-Trail-Simulator",
-    demo: null,
-  },
+  number: "01",
+  title: "Job Trail Simulator",
+  description:
+    "A team project where freshers practise software developer tasks, such as bug fixing and system design, in simulated workspaces and get AI feedback from Gemini. I worked on the frontend, with AI-assisted development.",
+  image: "/projects/job-trail-simulator.png",
+  technologies: ["React", "Tailwind CSS", "FastAPI", "SQLite", "Gemini API"],
+  github: "https://github.com/kavyamohanan476/Job-trail-simulator",
+  demo: "https://job-trail-simulator-pi.vercel.app/",
+},
 
   {
     number: "02",

@@ -4,7 +4,7 @@ function Hero() {
 
       <div className="hero-content">
 
-        <p className="hero-role">FRONTEND DEVELOPER</p>
+        <p className="hero-role">SOFTWARE DEVELOPER</p>
 
         <h1>
           Hi, I'm <span>KAVYA M</span>
@@ -12,7 +12,7 @@ function Hero() {
 
         <p className="hero-description">
           I build responsive web applications using React,
-          JavaScript and APIs.
+          JavaScript, Node, Express and APIs.
         </p>
 
         <div className="hero-buttons">
@@ -21,7 +21,7 @@ function Hero() {
           </a>
 
           <a
-                href="/Kavya_Mohan.pdf"
+                href="/KAVYA-M-Resume.pdf"
                 download
                 className="secondary-btn"
                 >
