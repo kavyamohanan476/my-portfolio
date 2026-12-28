@@ -1,7 +1,5 @@
 function Skills() {
   const skillCategories = [
-    function Skills() {
-  const skillCategories = [
     {
       title: "Programming Languages",
       skills: ["JavaScript", "Python", "SQL"]
@@ -59,9 +57,6 @@ function Skills() {
       ]
     }
   ];
-}
-  ];
-
 
   return (
     <section id="skills" className="skills">
