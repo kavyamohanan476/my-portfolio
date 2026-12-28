@@ -1,58 +1,39 @@
-function ProjectCard({
-  number,
+import Button from "./Button";
+export default function ProjectCard({
   title,
-  description,
   image,
-  technologies,
-  github,
+  description,
+  tags,
+  code,
   demo,
-  featured,
 }) {
   return (
-    <article
-      className={`project-card ${
-        featured ? "featured-project" : ""
-      }`}
-    >
-      <div className="project-image">
-        <img src={image} alt={title} />
-      </div>
-
-      <div className="project-content">
-        <p className="project-number">{number}</p>
-
+    <article className="card">
+      <img src={image} alt={title + " screenshot"} />
+      <div>
         <h3>{title}</h3>
-
         <p>{description}</p>
-
-        <div className="project-tech">
-          {technologies.map((technology) => (
-            <span key={technology}>{technology}</span>
+        <div className="tags">
+          {tags.map((tag) => (
+            <span key={tag}>{tag}</span>
           ))}
         </div>
-
-        <div className="project-links">
-          <a
-            href={github}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
-
-          {demo && (
-            <a
-              href={demo}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Live Demo
-            </a>
-          )}
+        <div className="actions">
+          <Button href={code}>
+            <svg aria-hidden="true">
+              <use href="/skills.svg#github" />
+            </svg>
+            Code
+          </Button>
+          <Button href={demo}>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" />
+              <path d="M10 7.5 17 12l-7 4.5Z" />
+            </svg>
+            Live Demo
+          </Button>
         </div>
       </div>
     </article>
   );
 }
-
-export default ProjectCard;

@@ -1,16 +1,32 @@
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
-
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 80px;
+  scroll-padding: 22px;
 }
-
 body {
-  font-family: Arial, sans-serif;
-  background: #0f172a;
-  color: white;
+  margin: auto;
+  width: min(1160px, 91%);
+  background:
+    radial-gradient(ellipse 50% 510px at 68% 9%, #0b2045, transparent), #030910;
+  color: #f6f8ff;
+  font:
+    16px/1.48 "Segoe UI",
+    sans-serif;
+  --blue: #35baff;
+  --line: #263549;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  font:
+    600 15px "Segoe UI",
+    sans-serif;
+  cursor: pointer;
+}
+a:hover,
+button:hover,
+summary:hover {
+  color: #73ceff;
 }
