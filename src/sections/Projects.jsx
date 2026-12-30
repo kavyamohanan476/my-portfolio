@@ -22,7 +22,7 @@ const projects = [
     title: "User Directory",
     image: "/projects/user-directory.png",
     description:
-      "Search and filter user records in the browser after fetching them from an API.",
+      "Browse user records fetched from a REST API and search or filter profiles in real time.",
     tags: ["React", "JavaScript", "REST API"],
     code: "https://github.com/kavyamohanan476/User-directory",
     demo: "https://user-directory-hazel.vercel.app/",
